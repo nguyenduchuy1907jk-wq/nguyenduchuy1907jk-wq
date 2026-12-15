@@ -87,7 +87,8 @@ On this blog, I share what I learn and build — from algorithms and data experi
 │                    (First Semester — 4.0 GPA)                       │
 │                  + Academic Scholarship (Second Semester)          │
 │                  + Completed National Defense and Security          │
-│                    Education Certificate                           │
+│                    Education Certificate
+│.                 +Government scholarship under Decree No. 179/2026/ND-CP|
 │                                                                     │
 │  [2022 → 2025]  THPT Thang Long High School                         │
 │                                                                     │
